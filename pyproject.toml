@@ -1,0 +1,28 @@
+[project]
+name = "Forca"
+version = "0.1.0"
+description = "jogo de forca"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "JH", email = "jhmsf23@gmail.com" }
+]
+dependencies = [
+    "flet>=0.84.0"
+]
+
+[dependency-groups]
+dev = [
+    "flet-cli>=0.84.0",
+    "flet-desktop>=0.84.0",
+    "flet-web>=0.84.0",
+]
+
+[tool.flet]
+org = "com.mycompany"
+product = "forca"
+company = "Flet"
+copyright = "Copyright (C) 2023-2026 by Flet"
+
+[tool.flet.app]
+path = "src"
